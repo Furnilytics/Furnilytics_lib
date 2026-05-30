@@ -22,8 +22,8 @@ Ideal for research automation, dashboards, and quantitative analysis pipelines.
 
 * API docs: [https://www.furnilytics.com/platform/api/#api-python](https://www.furnilytics.com/platform/api/#api-python)
 * Data catalogue: [https://www.furnilytics.com/platform/data-catalogue/](https://www.furnilytics.com/platform/data-catalogue/)
-* API discovery: [https://furnilytics-api.fly.dev/](https://furnilytics-api.fly.dev/)
-* OpenAPI schema: [https://furnilytics-api.fly.dev/openapi.json](https://furnilytics-api.fly.dev/openapi.json)
+* API discovery: [https://api.furnilytics.com/](https://api.furnilytics.com/)
+* OpenAPI schema: [https://api.furnilytics.com/openapi.json](https://api.furnilytics.com/openapi.json)
 * GitHub source: [https://github.com/Furnilytics/Furnilytics_lib](https://github.com/Furnilytics/Furnilytics_lib)
 * PyPI package: [https://pypi.org/project/furnilytics/](https://pypi.org/project/furnilytics/)
 

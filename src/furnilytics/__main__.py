@@ -8,7 +8,7 @@ from .client import Client, ClientError
 def main():
     p = argparse.ArgumentParser(prog="furnilytics", description="CLI for Furnilytics API")
     p.add_argument("--api-key", default=os.getenv("FURNILYTICS_API_KEY"), help="Optional (only needed for pro datasets)")
-    p.add_argument("--base-url", default=os.getenv("FURNILYTICS_BASE_URL", "https://furnilytics-api.fly.dev"))
+    p.add_argument("--base-url", default=os.getenv("FURNILYTICS_BASE_URL", "https://api.furnilytics.com"))
 
     sub = p.add_subparsers(dest="cmd", required=True)
 

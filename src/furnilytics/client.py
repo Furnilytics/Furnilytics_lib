@@ -11,7 +11,7 @@ from urllib3.util.retry import Retry
 
 import pandas as pd
 
-BASE_URL = "https://furnilytics-api.fly.dev"
+BASE_URL = "https://api.furnilytics.com"
 
 
 class ClientError(Exception): ...
