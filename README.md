@@ -18,6 +18,17 @@ Ideal for research automation, dashboards, and quantitative analysis pipelines.
 
 ---
 
+## Links
+
+* API docs: [https://www.furnilytics.com/platform/api/#api-python](https://www.furnilytics.com/platform/api/#api-python)
+* Data catalogue: [https://www.furnilytics.com/platform/data-catalogue/](https://www.furnilytics.com/platform/data-catalogue/)
+* API discovery: [https://furnilytics-api.fly.dev/](https://furnilytics-api.fly.dev/)
+* OpenAPI schema: [https://furnilytics-api.fly.dev/openapi.json](https://furnilytics-api.fly.dev/openapi.json)
+* GitHub source: [https://github.com/Furnilytics/Furnilytics_lib](https://github.com/Furnilytics/Furnilytics_lib)
+* PyPI package: [https://pypi.org/project/furnilytics/](https://pypi.org/project/furnilytics/)
+
+---
+
 ## Installation
 
 ```bash
@@ -248,6 +259,10 @@ furnilytics/
 Furnilytics is a data-driven market intelligence initiative focused on the global furniture industry, integrating macroeconomic, trade, retail, and digital demand data into structured datasets and analytical indicators.
 
 Website: [https://www.furnilytics.com](https://www.furnilytics.com)
+
+API documentation: [https://www.furnilytics.com/platform/api/#api-python](https://www.furnilytics.com/platform/api/#api-python)
+
+Dataset catalogue: [https://www.furnilytics.com/platform/data-catalogue/](https://www.furnilytics.com/platform/data-catalogue/)
 
 ---
 

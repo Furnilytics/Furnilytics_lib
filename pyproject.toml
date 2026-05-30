@@ -1,16 +1,18 @@
 [project]
 name = "furnilytics"
-version = "0.2.7"
-description = "Python client for the Furnilytics API."
+version = "0.2.8"
+description = "Python client for Furnilytics furniture market datasets."
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [{name="Thijs Meijerink", email="thijs.meijerink@furnilytics.com"}]
-license = {text = "MIT"}
+license = "MIT"
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
-  "Operating System :: OS Independent"
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Office/Business :: Financial"
 ]
+keywords = ["furniture", "market data", "analytics", "api", "pandas"]
 dependencies = [
   "requests>=2.32",
   "urllib3>=2.2",
@@ -19,4 +21,9 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://www.furnilytics.com"
-
+Documentation = "https://www.furnilytics.com/platform/api/#api-python"
+Source = "https://github.com/Furnilytics/Furnilytics_lib"
+PyPI = "https://pypi.org/project/furnilytics/"
+"Data Catalogue" = "https://www.furnilytics.com/platform/data-catalogue/"
+"API Discovery" = "https://furnilytics-api.fly.dev/"
+"OpenAPI Schema" = "https://furnilytics-api.fly.dev/openapi.json"

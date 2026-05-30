@@ -42,7 +42,7 @@ class Client:
     api_key: str | None = None
     base_url: str = BASE_URL
     timeout: int = 20
-    user_agent: str = "furnilytics-python/0.2.0"
+    user_agent: str = "furnilytics-python/0.2.8"
 
     _last_meta: Dict[str, Any] = field(default_factory=dict, init=False, repr=False)
 
