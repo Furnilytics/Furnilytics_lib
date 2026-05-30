@@ -1,6 +1,6 @@
 [project]
 name = "furnilytics"
-version = "0.2.8"
+version = "0.2.9"
 description = "Python client for Furnilytics furniture market datasets."
 readme = "README.md"
 requires-python = ">=3.9"
